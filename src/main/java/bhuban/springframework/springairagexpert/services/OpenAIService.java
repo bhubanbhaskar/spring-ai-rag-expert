@@ -1,12 +1,9 @@
-package guru.springframework.springairagexpert.services;
+package bhuban.springframework.springairagexpert.services;
 
 
-import guru.springframework.springairagexpert.model.Answer;
-import guru.springframework.springairagexpert.model.Question;
+import bhuban.springframework.springairagexpert.model.Answer;
+import bhuban.springframework.springairagexpert.model.Question;
 
-/**
- * Created by jt, Spring Framework Guru.
- */
 public interface OpenAIService {
 
     Answer getAnswer(Question question);

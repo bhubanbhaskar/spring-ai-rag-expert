@@ -1,4 +1,4 @@
-package guru.springframework.springairagexpert.model;
+package bhuban.springframework.springairagexpert.model;
 
 public record Question(String question) {
 }
